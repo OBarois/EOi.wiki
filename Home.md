@@ -1,3 +1,3 @@
 Welcome to the EOi wiki!
 
-[Design](/Design)
+[Design](./Design)
